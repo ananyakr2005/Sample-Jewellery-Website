@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Rooh Jewels</title>
+<style>
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fff8f2;
+  color: #4b3a2f;
+  margin: 0;
+  line-height: 1.6;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: linear-gradient(135deg, #b78b7e, #d4a88c);
+  color: white;
+  position: sticky;
+  top: 0;
+  border-radius: 0 0 15px 15px;
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+nav a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+
+.about-intro {
+  padding-top: 60px; /* gives space below the sticky header */
+}
+
+
+.btn, .confirm-btn, .newsletter button {
+  background: #b78b7e;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn:hover, .confirm-btn:hover, .newsletter button:hover {
+  background: #d4a88c;
+}
+
+
+.about-intro, .featured, .newsletter, .cart-section {
+  text-align: center;
+  padding: 40px 15px;
+  margin: 20px auto;
+  max-width: 900px;
+  border-radius: 12px;
+  background: #fff2e0;
+}
+
+.about-intro h2, .featured h2 {
+  color: #b78b7e;
+}
+
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.product {
+  background: #fff8f2;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.product h3 {
+  color: #b78b7e;
+}
+
+.price {
+  font-weight: 600;
+  color: #8c5b4d;
+}
+
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin: 10px auto;
+  background: #fff2e0;
+  border-radius: 10px;
+  max-width: 700px;
+}
+
+
+.checkout-form input,
+.checkout-form textarea,
+.checkout-form select,
+.newsletter input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #d4a88c;
+}
+
+
+footer {
+  background: linear-gradient(135deg, #b78b7e, #d4a88c);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+}
+
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .hero h2 {
+    font-size: 1.5rem;
+  }
+}
+</style>
+
+
+</head>
+<body>
+  <header>
+    <img src="logo.jpg">
+    <h1>💎 Rooh Jewels</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart 🛒</a>
+      <a href="logout.php">Logout</a>
+    </nav>
+        
+
+  </header>
+
+  <section class="about-hero">
+    <h2>Our Story, Your Reflection</h2>
+    <p>Every sparkle has a soul — welcome to the heart of Rooh Jewels.</p>
+  </section>
+
+  <section class="about-content">
+    <div class="about-text">
+      <h2>Where Craft Meets Emotion ✨</h2>
+      <p>
+        <strong>Rooh</strong> — a word that means *soul* — is more than just a name; it’s the essence of who we are.  
+        Founded with the belief that jewellery should do more than adorn — it should tell a story, hold a memory, and reflect the beauty within.
+      </p>
+      <p>
+        Each piece from Rooh Jewels is handcrafted by skilled artisans who carry forward centuries of Indian jewellery-making traditions.
+        We combine intricate craftsmanship with modern design sensibilities to create timeless treasures that are elegant, soulful, and unique.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="Necklace.jpeg" alt="Artisan crafting jewellery" height="300" wright="300">
+    </div>
+  </section>
+
+  <section class="mission">
+    <h2>Our Mission 💫</h2>
+    <p>
+      To craft jewellery that resonates with emotions, captures timeless beauty, and empowers every individual to express their inner radiance.
+    </p>
+    <p>
+      We are committed to sustainability, ethical sourcing, and creating designs that celebrate both tradition and individuality.
+      Every Rooh creation is a celebration of life’s most beautiful moments — small or grand.
+    </p>
+  </section>
+
+  <section class="craftsmanship">
+    <h2>Our Craftsmanship</h2>
+    <p>
+      From delicate engravings to precise stone settings, every Rooh piece goes through a journey of passion and perfection.
+      Our designers draw inspiration from nature, culture, and emotion — ensuring that each collection carries a touch of story, heart, and authenticity.
+    </p>
+    <p>
+      Whether it’s gold, silver, or rose-tinted hues, every gem and metal we use is ethically chosen, hand-finished, and polished to perfection — because you deserve nothing less than brilliance.
+    </p>
+  </section>
+
+  <section class="values">
+    <h2>What We Stand For 🌿</h2>
+    <ul>
+      <li>✨ Timeless craftsmanship and artistic design</li>
+      <li>💚 Ethical sourcing and sustainability</li>
+      <li>💎 Empowering self-expression through beauty</li>
+      <li>🤍 Spreading joy, confidence, and elegance</li>
+    </ul>
+  </section>
+
+  <section class="cta">
+    <h2>Be a Part of Our Story</h2>
+    <p>
+      Every jewel has a soul — let yours shine with Rooh.  
+      Discover our collection and find the piece that feels made just for you.
+    </p>
+    <a href="products.html" class="btn">Explore Our Collection</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Rooh Jewels | Where Every Sparkle Tells a Story ✨</p>
+  </footer>
+</body>
+</html>

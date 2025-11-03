@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rooh Jewels | Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="logo.jpg" height="" weight="">
+    <h1>💎 Rooh Jewels</h1>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart 🛒</a>
+      <a href="logout.php">Logout</a>
+    </nav>
+  </header>
+
+  
+  <section class="hero">
+    <h2>Elegance That Speaks to Your Soul</h2>
+    <p>Every sparkle tells a story — of grace, beauty, and timeless charm. Discover handcrafted jewellery that celebrates the spirit of every woman.</p>
+    <a href="products.html" class="btn">Shop Now</a>
+  </section>
+
+  
+  <section class="about-intro">
+    <h2>Welcome to Rooh Jewels</h2>
+    <p>
+      At <strong>Rooh Jewels</strong>, we believe that true beauty lies in the details. Our artisans pour heart and soul into every piece, 
+      blending traditional craftsmanship with modern artistry to create jewels that mirror your inner glow.
+    </p>
+    <p>
+      Whether it’s a delicate necklace, a statement ring, or a timeless pair of earrings — every creation is designed to capture emotions, 
+      memories, and the essence of you.
+    </p>
+  </section>
+
+
+  <section class="featured">
+    <h2>✨ Featured Collection</h2>
+    <div class="product-list">
+      <div class="product">
+        <img src="exclusive.jpg" alt="Ethereal Necklace" height="200" weight="200">
+        <h3>Ethereal Gold Necklace</h3>
+        <p>Grace meets grandeur — crafted to make every moment unforgettable.</p>
+      </div>
+      <div class="product">
+        <img src="product-31.jpg" alt="Silver Drops" height="300" weight="200">
+        <h3>Moonlit Silver Drops</h3>
+        <p>Elegant simplicity with a shimmer that speaks louder than words.</p>
+      </div>
+      <div class="product">
+        <img src="product-27.jpg" alt="Rose Gold Bangle" height="300" weight="200">
+        <h3>Rose Gold Harmony Bangle</h3>
+        <p>A symphony of sophistication and charm — perfect for every occasion.</p>
+      </div>
+    </div>
+    <a href="products.html" class="btn">Explore All Products</a>
+  </section>
+
+
+  <section class="testimonials">
+    <h2>What Our Customers Say 💖</h2>
+    <div class="reviews">
+      <div class="review">
+        <p>"Rooh Jewels made my wedding day magical. The necklace I wore felt like it was made just for me!"</p>
+        <span>— Anjali Sharma</span>
+      </div>
+      <div class="review">
+        <p>"Absolutely stunning craftsmanship! Every detail is so elegant and thoughtful."</p>
+        <span>— Meera R.</span>
+      </div>
+      <div class="review">
+        <p>"The collection is divine. I love how every piece feels so unique and full of life!"</p>
+        <span>— Riya Kapoor</span>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="newsletter">
+    <h2>Stay Connected</h2>
+    <p>Be the first to know about our new arrivals, exclusive offers, and festive discounts.</p>
+    <form>
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit" class="btn">Subscribe</button>
+    </form>
+  </section>
+
+
+  <footer>
+    <p>© 2025 Rooh Jewels | Crafted with ❤️ to Reflect Your Soul</p>
+    <p>Follow us on 
+      <a href="#">Instagram</a> | 
+      <a href="#">Facebook</a> | 
+      <a href="#">Pinterest</a>
+    </p>
+  </footer>
+  
+<div class="theme-switcher">
+  <div class="gold" onclick="setTheme('gold')"></div>
+  <div class="rosegold" onclick="setTheme('rosegold')"></div>
+  <div class="silver" onclick="setTheme('silver')"></div>
+</div>
+
+<script>
+function setTheme(color) {
+  const root = document.documentElement;
+  if (color === 'gold') {
+    root.style.setProperty('--primary-color', '#c8a951');
+    root.style.setProperty('--secondary-color', '#e2c275');
+  } else if (color === 'rosegold') {
+    root.style.setProperty('--primary-color', '#b78b7e');
+    root.style.setProperty('--secondary-color', '#d4a88c');
+  } else if (color === 'silver') {
+    root.style.setProperty('--primary-color', '#9ea7b8');
+    root.style.setProperty('--secondary-color', '#bcc7d4');
+  }
+}
+</script>
+
+</body>
+</html>
